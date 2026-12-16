@@ -36,8 +36,9 @@ TIPOS = ("REGRAS", "ENTIDADE", "TABELA", "PRECIFICAÇÃO")
 # O módulo precisa ter: ler_origem, valores_distintos, data_inicio_arquivo,
 # destinos e processar (mesma assinatura do DIGIO).
 SCRIPTS = {
-    "DIGIO": {
-        "modulo": "conversores.digio",
+    "DIGIO": {"modulo": "conversores.digio", "descricao": "..."},
+    "DAYCOVAL": {"modulo": "conversores.daycoval", "descricao": "..."},
+}
         "descricao": "Converte a planilha de condições comerciais da DIGIO em "
                      "REGRAS, ENTIDADE, TABELA e PRECIFICAÇÃO.",
     },
